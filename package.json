@@ -1,0 +1,23 @@
+{
+  "name": "affodebal-medical-technologies",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pawan37722/2420960#readme",
+  "bugs": {
+    "url": "https://github.com/pawan37722/2420960/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pawan37722/2420960.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
