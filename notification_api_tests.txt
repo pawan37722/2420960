@@ -1,0 +1,40 @@
+Testing Notification API endpoints:
+
+1. GET http://localhost:3001/api/notifications
+Expected Response:
+{
+  "success": true,
+  "notifications": [
+    {
+      "ID": "...",
+      "Type": "Event",
+      "Message": "...",
+      "Timestamp": "..."
+    },
+    ...
+  ]
+}
+
+2. GET http://localhost:3001/api/notifications?limit=5&notification_type=Placement
+Expected Response:
+{
+  "success": true,
+  "notifications": [
+    {
+      "ID": "...",
+      "Type": "Placement",
+      "Message": "...",
+      "Timestamp": "..."
+    }
+    ... (max 5)
+  ]
+}
+
+3. GET http://localhost:3001/api/notifications/priority?limit=10
+Expected Response:
+{
+  "success": true,
+  "notifications": [
+     ... (sorted by priority Placement > Result > Event)
+  ]
+}
